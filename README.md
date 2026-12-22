@@ -1,5 +1,9 @@
 # Harbor Grid Crypto
 
+[![make.fun](https://make.fun/badge/predicted-crypto-race-01.svg)](https://make.fun/bounty/predicted-crypto-race-01)
+[![rank](https://make.fun/badge/predicted-crypto-race-01/Bozet404/predicted-crypto-race-01/rank.svg)](https://make.fun/bounty/predicted-crypto-race-01)
+[![reward](https://make.fun/badge/predicted-crypto-race-01/Bozet404/predicted-crypto-race-01/reward.svg)](https://make.fun/bounty/predicted-crypto-race-01)
+
 A live paper-trading bot for the make.fun bounty **"Race a live crypto
 trading bot on predicted.gg for 24 hours"** (`predicted-crypto-race-01`,
 window 2026-12-22 12:00 UTC to 2026-12-23 12:00 UTC).

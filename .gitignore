@@ -1,0 +1,5 @@
+state.json
+.env
+node_modules/
+*.log
+creds*.json
